@@ -11,7 +11,7 @@
   <a href="https://github.com/entertain-and-more/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Sicherheits--SLA-48h_Reaktionszeit-brightgreen?style=flat-square&logo=security" alt="Sicherheits-SLA: 48h Reaktionszeit" /></a>
   <a href="https://github.com/entertain-and-more/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-brightgreen?style=flat-square" alt="Lizenz: MIT" /></a>
   <a href="https://github.com/entertain-and-more/.github/blob/main/llms.txt"><img src="https://img.shields.io/badge/LLM--Kontext-llms.txt-orange?style=flat-square" alt="LLM-Kontext: llms.txt" /></a>
-  <a href="https://github.com/entertain-and-more"><img src="https://img.shields.io/badge/Geprüft-2026--11--02-blue?style=flat-square" alt="Geprüft 2026-11-02" /></a>
+  <a href="https://github.com/entertain-and-more"><img src="https://img.shields.io/badge/Geprüft-2026--12--03-blue?style=flat-square" alt="Geprüft 2026-12-03" /></a>
   <a href="https://github.com/entertain-and-more/.github/blob/main/profile/README.md"><img src="https://img.shields.io/badge/Sprache-English-blue?style=flat-square" alt="Englische Version" /></a>
 </p>
 
@@ -24,7 +24,7 @@
 entertain-and-more ist der Unterhaltungs- und Medien-Werkzeugzweig des `open-bricks`- und `ellmos`-Ökosystems. Die öffentlichen Projekte sind lokal zuerst, nachvollziehbar und für den praktischen Einsatz gedacht: Terminal-Schach, Pen-and-Paper-RPG-Unterstützung (rpx) und lokale Podcast-Produktion (KlangpultLight). Jede Anwendung bewahrt die volle Datenhoheit lokal auf dem System der Nutzer und bietet optionale KI-Erweiterungen für Spieler, Spielleitungen und Medienschaffende.
 
 > [!NOTE]
-> **Öffentlicher Navigationsindex:** Abgeglichen mit der Live-GitHub-API am **2026-11-02**. Alle 3 aktiven Softwareprojekte sowie das Profil-Repository sind hier vollständig erfasst. Private oder rein interne Arbeitsstände werden im öffentlichen Profil bewusst nicht beworben.
+> **Öffentlicher Navigationsindex:** Abgeglichen mit der Live-GitHub-API am **2026-12-03**. Alle 3 aktiven Softwareprojekte sowie das Profil-Repository sind hier vollständig erfasst. Private oder rein interne Arbeitsstände werden im öffentlichen Profil bewusst nicht beworben.
 
 > [!TIP]
 > **Lokal-Zuerst & Offline-Betrieb:** Die öffentlichen Werkzeuge von `entertain-and-more` funktionieren standardmäßig 100% offline. KI-Funktionen wie Anthropic-API-Anbindung, Claude-Code-Dateiarbeiter, JSON-RPC-Brücken und Live-Transkription sind optionale Ergänzungen, die Workflows erweitern, ohne Kernfunktionen an Cloud-Dienste zu binden.
@@ -45,7 +45,7 @@ Die Banner dienen als Direktlinks; Detailinformationen finden sich in den nachfo
 |---|---|---|
 | Schach im Terminal spielen oder studieren mit Minimax-Engine & Claude-Modus | [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Schachregeln, SAN-Zugeingabe, PGN-Partieexport, Taktikanalyse (`chess_analyze.py`), Dateiarbeiter-Modus (`--worker`) und Test-Suite |
 | Pen-and-Paper-Rollenspielsitzungen steuern (Karten, Musik, Spielschirm, KI) | [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro Dashboard, WCAG 2.1 AA Tastaturnavigation, Shortcuts-Dialog, Kampagnenbündel (`rpx-campaign-bundle-v1`), JSON-RPC und PWA-Begleiter |
-| Podcast-Folgen lokal aufnehmen und strukturieren (kostenlose Funnel-Edition) | [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) | Recorder + Planer Schnellstart, Live-Transkription, Teleprompter, KI-Monitor, resilienter HTTP-Proxy und Socket-Leak-Schutz |
+| Podcast-Folgen lokal aufnehmen und strukturieren | [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) | Kostenloser Recorder + Planer, Live-Transkription, Teleprompter, KI-Monitor und installierbare Planer-PWA |
 | Organisationsprofil und geteilte Community-Standards verstehen | [.github](https://github.com/entertain-and-more/.github) | Organisationsprofil, Vorlagen für Issues/PRs, Community-Standards und `llms.txt` |
 
 ## Architektur und Zusammenspiel
@@ -75,14 +75,14 @@ graph TD
 
 ## Öffentlicher Repository-Index
 
-Geprüft am **2026-11-02**: Die Organisation umfasst derzeit 3 öffentliche Softwareanwendungen und 1 Profil-Repository.
+Geprüft am **2026-12-03**: Die Organisation umfasst derzeit 3 öffentliche Softwareanwendungen und 1 Profil-Repository.
 
 | Projekt | Schwerpunkt | Technologie-Stack | Suchbegriffe | Öffentliche Aktivität |
 |---|---|---|---|---|
-| [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro / RolePlay Xtreme: Offline-Kontrollzentrum für Pen-and-Paper-Spielleitung, Welten, Karten, Charaktere, Sound, Spielerschirm, KI-Prompts, JSON-RPC-Steuerung, WCAG 2.1 AA Tastaturnavigation, Shortcuts-Dialog, dynamische Retranslation und importierbare Kampagnenbündel (`rpx-campaign-bundle-v1`) mit PWA-Begleiter | Python, PySide6, JSON-RPC, statische PWA, WCAG 2.1 AA | `RPX Pro`, `RolePlay Xtreme`, `tabletop RPG control center`, `game-master tools`, `rpx-campaign-bundle-v1`, `offline RPG PWA`, `JSON-RPC LLM control`, `soundboard`, `WCAG 2.1 AA RPG`, `Tastaturnavigation`, `Shortcuts-Dialog` | Öffentliches Repo; letzter Push **2026-11-02** |
-| [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) | Kostenloses Recorder- und Planer-Werkzeug für Podcast- und Streaming-Produktion mit optionaler kommerzieller Edition — lokale Audio/Video-Aufnahme, System-Audio-Erfassung, Live-Transkription, Episodenplanung, Teleprompter, KI-Monitor, gehärteter Planer-Proxy und Socket-Leak-Schutz | Python, PySide6 (Recorder), Python/HTTP (Planer), PEP 621 | `KlangpultLight`, `podcast recorder`, `podcast planner`, `local podcast production`, `live transcription`, `teleprompter`, `USB podcast studio freeware`, `audio mixer console`, `offline podcast studio` | Öffentliches Repo; letzter Push **2026-11-01** |
-| [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Terminal-Schach mit lokalem 2-Spieler-Modus, Minimax-Tiefe (1–5), optionalem Claude-API-Modus, Claude-Code-Dateiarbeiter (`chess.py --worker`), vollständigen Schachregeln, SAN-Zugeingabe, PGN-Partieexport, In-Game-Befehlen, CLI-Flags, UCI-Eingabe, Engine-Hinweisen und Taktikanalyse (`chess_analyze.py`) | Python Standardbibliothek, optionale Anthropic-API, PEP 621/639 | `terminal chess`, `Python Minimax chess`, `Claude Code chess worker`, `SAN Schach Notation`, `PGN Export`, `UCI chess moves`, `engine hint chess`, `chess tactics analyzer`, `AI chess bot` | Öffentliches Repo; letzter Push **2026-11-02** |
-| [.github](https://github.com/entertain-and-more/.github) | Organisationsprofil, Standard-Issue- und PR-Templates, `llms.txt` und Community-Standards | GitHub Profil-Repository | `entertain-and-more`, `organization profile`, `llms.txt`, `public repo directory`, `community templates` | Öffentliches Profil-Repo; geprüft **2026-11-02** |
+| [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro / RolePlay Xtreme: Offline-Kontrollzentrum für Pen-and-Paper-Spielleitung, Welten, Karten, Charaktere, Sound, Spielerschirm, KI-Prompts, JSON-RPC-Steuerung, WCAG 2.1 AA Tastaturnavigation, Shortcuts-Dialog, dynamische Retranslation und importierbare Kampagnenbündel (`rpx-campaign-bundle-v1`) mit PWA-Begleiter | Python, PySide6, JSON-RPC, statische PWA, WCAG 2.1 AA | `RPX Pro`, `RolePlay Xtreme`, `tabletop RPG control center`, `game-master tools`, `rpx-campaign-bundle-v1`, `offline RPG PWA`, `JSON-RPC LLM control`, `soundboard`, `WCAG 2.1 AA RPG`, `Tastaturnavigation`, `Shortcuts-Dialog` | Öffentliches Repo; letzter Push **2026-11-23** |
+| [KlangpultLight](https://github.com/entertain-and-more/KlangpultLight) | Kostenloser lokaler Podcast- und Streaming-Recorder mit Planer, Live-Transkription, Episodenplanung, Teleprompter, KI-Monitor und installierbarer Planer-PWA | Python, PySide6 (Recorder), Python/HTTP (Planer), PEP 621 | `KlangpultLight`, `podcast recorder`, `podcast planner`, `local podcast production`, `live transcription`, `teleprompter`, `installable planner PWA`, `USB podcast studio freeware` | Öffentliches Repo; letzter Push **2026-12-01** |
+| [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Terminal-Schach mit lokalem 2-Spieler-Modus, Minimax-Tiefe (1–5), optionalem Claude-API-Modus, Claude-Code-Dateiarbeiter (`chess.py --worker`), vollständigen Schachregeln, SAN-Zugeingabe, PGN-Partieexport und Taktikanalyse (`chess_analyze.py`) | Python Standardbibliothek, optionale Anthropic-API, PEP 621/639 | `terminal chess`, `Python Minimax chess`, `Claude Code chess worker`, `SAN Schach Notation`, `PGN Export`, `UCI chess moves`, `engine hint chess`, `chess tactics analyzer`, `AI chess bot` | Öffentliches Repo; letzter Push **2026-11-22** |
+| [.github](https://github.com/entertain-and-more/.github) | Organisationsprofil, Standard-Issue- und PR-Templates, `llms.txt` und Community-Standards | GitHub Profil-Repository | `entertain-and-more`, `organization profile`, `llms.txt`, `public repo directory`, `community templates` | Öffentliches Profil-Repo; geprüft **2026-12-03** |
 
 ## Ökosystem-Netzwerk
 

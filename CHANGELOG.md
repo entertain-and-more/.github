@@ -2,6 +2,13 @@
 
 All notable changes to the `entertain-and-more/.github` organization profile repository will be documented in this file.
 
+## [2026-12-03]
+
+### Added & Updated
+- Refreshed the English and German organization profile, root README, and `llms.txt` from the live public inventory: 4 repositories, with no missing public projects.
+- Updated per-repository public activity dates and current discovery copy, including KlangpultLight's installable Planer PWA.
+- Updated the existing profile-parity contract for the current verification date and activity snapshot; 11 tests passed and the privacy check passed for 7 files with `public_count=4`.
+
 ## [2026-11-02]
 
 ### Added & Updated

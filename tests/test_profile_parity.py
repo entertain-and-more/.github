@@ -97,8 +97,8 @@ def test_private_repo_leak_guard():
 
 
 def test_check_timestamp_parity():
-    """Verify verification date 2026-11-02 across profile files."""
-    expected_iso = "2026-11-02"
+    """Verify verification date 2026-12-03 across profile files."""
+    expected_iso = "2026-12-03"
 
     en_content = get_file_content("profile/README.md")
     assert expected_iso in en_content
@@ -114,7 +114,7 @@ def test_check_timestamp_parity():
 
 
 def test_activity_snapshot_integrity():
-    """Verify recent push activity entries in profile READMEs."""
+    """Verify recent public push dates for each repository in profile READMEs."""
     en_content = get_file_content("profile/README.md")
     de_content = get_file_content("profile/README_de.md")
 
@@ -122,9 +122,17 @@ def test_activity_snapshot_integrity():
         assert repo in en_content
         assert repo in de_content
 
-    for date in ["2026-11-02", "2026-11-01"]:
-        assert date in en_content
-        assert date in de_content
+    for repo, date in {
+        "rpx": "2026-11-23",
+        "KlangpultLight": "2026-12-01",
+        "ChatAndChess": "2026-11-22",
+        ".github": "2026-12-03",
+    }.items():
+        for content in [en_content, de_content]:
+            assert any(
+                f"[{repo}](" in line and date in line
+                for line in content.splitlines()
+            )
 
 
 def test_ecosystem_cross_linking():
@@ -170,8 +178,8 @@ def test_verification_badges():
     """Verify date-stamped verification badges in profile READMEs."""
     en_content = get_file_content("profile/README.md")
     de_content = get_file_content("profile/README_de.md")
-    assert "Verified-2026--11--02-blue" in en_content
-    assert "Geprüft-2026--11--02-blue" in de_content
+    assert "Verified-2026--12--03-blue" in en_content
+    assert "Geprüft-2026--12--03-blue" in de_content
 
 
 def test_ecosystem_zero_leak_hardening():
