@@ -1,9 +1,7 @@
-# -*- coding: utf-8 -*-
 """Contract tests for entertain-and-more organization profile parity and integrity."""
 
 import os
 import re
-import pytest
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
@@ -15,14 +13,9 @@ PUBLIC_REPOS = [
 ]
 
 SISTER_ORGS = [
-    "open-bricks",
-    "ellmos-ai",
-    "file-bricks",
-    "doc-bricks",
-    "dev-bricks",
+    "open201miles",
+    "13upto200",
     "research-line",
-    "biotec-line",
-    "assistassets-ai",
     "entertain-and-more",
     "um-bruch",
     "lukisch",
@@ -38,7 +31,7 @@ PRIVATE_REPOS = [
 def get_file_content(relative_path: str) -> str:
     path = os.path.join(REPO_ROOT, relative_path)
     assert os.path.exists(path), f"File not found: {path}"
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, encoding="utf-8") as f:
         return f.read()
 
 
@@ -96,21 +89,19 @@ def test_private_repo_leak_guard():
         assert len(klangpult_matches) == 0, f'Leak violation: standalone private "Klangpult" found in {rel_path}'
 
 
+def test_no_ellmos_brand_in_profiles():
+    """Verify legacy ellmos brand references are removed from profile documents."""
+    for rel_path in ["profile/README.md", "profile/README_de.md", "README.md", "llms.txt"]:
+        content = get_file_content(rel_path)
+        assert "ellmos" not in content.lower(), f'Legacy "ellmos" reference found in {rel_path}'
+
+
 def test_check_timestamp_parity():
-    """Verify verification date 2026-10-03 across profile files."""
-    expected_iso = "2026-10-03"
-
-    en_content = get_file_content("profile/README.md")
-    assert expected_iso in en_content
-
-    de_content = get_file_content("profile/README_de.md")
-    assert expected_iso in de_content
-
-    root_content = get_file_content("README.md")
-    assert expected_iso in root_content
-
-    llms_content = get_file_content("llms.txt")
-    assert expected_iso in llms_content
+    """Verify verification date 2026-12-08 across profile files."""
+    expected_iso = "2026-12-08"
+    for rel_path in ["profile/README.md", "profile/README_de.md", "README.md", "llms.txt"]:
+        content = get_file_content(rel_path)
+        assert expected_iso in content, f"Date {expected_iso} missing from {rel_path}"
 
 
 def test_activity_snapshot_integrity():
@@ -122,7 +113,7 @@ def test_activity_snapshot_integrity():
         assert repo in en_content
         assert repo in de_content
 
-    for date in ["2026-10-03", "2026-10-02", "2026-09-22"]:
+    for date in ["2026-12-07", "2026-12-01", "2026-11-22"]:
         assert date in en_content
         assert date in de_content
 
@@ -154,7 +145,7 @@ def test_utf8_encoding_and_umlauts():
     assert "\ufffd" not in de_content, "Unicode replacement character (mojibake) in profile/README_de.md"
     assert "Öffentliche" in de_content
     assert "Spiele" in de_content
-    assert "Dachorganisation" in de_content
+    assert "Schwesterorganisationen" in de_content
 
 
 def test_security_policy_parity():
@@ -170,8 +161,8 @@ def test_verification_badges():
     """Verify date-stamped verification badges in profile READMEs."""
     en_content = get_file_content("profile/README.md")
     de_content = get_file_content("profile/README_de.md")
-    assert "Verified-2026--10--03-blue" in en_content
-    assert "Geprüft-2026--10--03-blue" in de_content
+    assert "Verified-2026--12--08-blue" in en_content
+    assert "Geprüft-2026--12--08-blue" in de_content
 
 
 def test_ecosystem_zero_leak_hardening():
