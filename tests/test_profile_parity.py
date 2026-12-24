@@ -9,7 +9,6 @@ PUBLIC_REPOS = [
     ".github",
     "ChatAndChess",
     "rpx",
-    "KlangpultLight",
 ]
 
 SISTER_ORGS = [
@@ -53,7 +52,7 @@ def test_markdown_fence_balance():
 
 
 def test_public_repo_inventory():
-    """Verify all 4 public repos are cataloged in core profile documents."""
+    """Verify all public repos are cataloged in core profile documents."""
     target_files = [
         "profile/README.md",
         "profile/README_de.md",
@@ -84,9 +83,8 @@ def test_private_repo_leak_guard():
                 f'Leak violation: private repo "{priv}" found in {rel_path}'
             )
 
-        # Ensure standalone private Klangpult (not KlangpultLight) is not referenced
-        klangpult_matches = re.findall(r"\bKlangpult\b(?!Light)", content)
-        assert len(klangpult_matches) == 0, f'Leak violation: standalone private "Klangpult" found in {rel_path}'
+        # Klangpult and KlangpultLight are both non-public
+        assert "klangpult" not in content.lower(), f'Leak violation: private "Klangpult" found in {rel_path}'
 
 
 def test_no_ellmos_brand_in_profiles():
@@ -97,8 +95,8 @@ def test_no_ellmos_brand_in_profiles():
 
 
 def test_check_timestamp_parity():
-    """Verify verification date 2026-12-08 across profile files."""
-    expected_iso = "2026-12-08"
+    """Verify verification date 2026-12-24 across profile files."""
+    expected_iso = "2026-12-24"
     for rel_path in ["profile/README.md", "profile/README_de.md", "README.md", "llms.txt"]:
         content = get_file_content(rel_path)
         assert expected_iso in content, f"Date {expected_iso} missing from {rel_path}"
@@ -109,11 +107,11 @@ def test_activity_snapshot_integrity():
     en_content = get_file_content("profile/README.md")
     de_content = get_file_content("profile/README_de.md")
 
-    for repo in ["ChatAndChess", "rpx", "KlangpultLight", ".github"]:
+    for repo in ["ChatAndChess", "rpx", ".github"]:
         assert repo in en_content
         assert repo in de_content
 
-    for date in ["2026-12-07", "2026-12-01", "2026-11-22"]:
+    for date in ["2026-12-07", "2026-11-22"]:
         assert date in en_content
         assert date in de_content
 
@@ -161,8 +159,8 @@ def test_verification_badges():
     """Verify date-stamped verification badges in profile READMEs."""
     en_content = get_file_content("profile/README.md")
     de_content = get_file_content("profile/README_de.md")
-    assert "Verified-2026--12--08-blue" in en_content
-    assert "Geprüft-2026--12--08-blue" in de_content
+    assert "Verified-2026--12--24-blue" in en_content
+    assert "Geprüft-2026--12--24-blue" in de_content
 
 
 def test_ecosystem_zero_leak_hardening():

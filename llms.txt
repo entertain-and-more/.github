@@ -1,36 +1,31 @@
 # entertain-and-more
 
-## Last-checked: 2026-12-08
+## Last-checked: 2026-12-24
 
 Canonical organization: https://github.com/entertain-and-more
 Organization profile repository: https://github.com/entertain-and-more/.github
 
-entertain-and-more is an organization for local-first games, AI-assisted RPG game-master workflows, and local podcast production tooling. It is intentionally separated from the mile201 personal LLM assistance ecosystem under open201miles and standalone desktop tools under 13upto200.
+entertain-and-more is an organization for local-first games and AI-assisted RPG game-master workflows. It is intentionally separated from the mile201 personal LLM assistance ecosystem under open201miles and standalone desktop tools under 13upto200.
 
 Public repository directory:
 
-Checked: 2026-12-08 (gh repo list entertain-and-more --visibility public)
-Public repository count: 4 (3 applications + 1 profile infrastructure repository)
+Checked: 2026-12-24 (gh repo list entertain-and-more --visibility public)
+Public repository count: 3 (2 applications + 1 profile infrastructure repository)
 Public-only boundary: this index covers repositories visible on GitHub; non-public repositories are omitted.
 
 - rpx: https://github.com/entertain-and-more/rpx
   - RPX Pro / RolePlay Xtreme, an open-source offline pen-and-paper RPG control center for worlds, maps, characters, missions, soundboard, player screen, AI prompts, JSON-RPC LLM control, import/exportable campaign bundles (`rpx-campaign-bundle-v1`), and PWA campaign-bundle viewing.
-  - Live public metadata: last public push 2026-12-07; 2 public stars; 0 forks at the 2026-12-08 check.
+  - Live public metadata: last public push 2026-12-07; 2 public stars; 0 forks at the 2026-12-24 check.
   - Relevant terms: RPX Pro, RolePlay Xtreme, tabletop RPG, game-master tools, RPG session manager, maps, soundboard, LLM integration, JSON-RPC, PWA companion, import campaign bundle, rpx-campaign-bundle-v1, Python, PySide6, open-source pen and paper control center.
-
-- KlangpultLight: https://github.com/entertain-and-more/KlangpultLight
-  - A free Recorder + Planer podcast/streaming production tool with an optional commercial edition. Local audio/video recording with system-audio capture, live transcription, episode planning, teleprompter, and an AI monitor.
-  - Live public metadata: last public push 2026-12-01; 1 public star; 0 forks at the 2026-12-08 check.
-  - Relevant terms: KlangpultLight, podcast recorder, podcast planner, local-first podcast production, live transcription, teleprompter, USB podcast studio freeware, local audio/video recording, AI monitor.
 
 - ChatAndChess: https://github.com/entertain-and-more/ChatAndChess
   - Terminal chess with local two-player mode, Minimax bot, optional Claude API mode, file-worker mode (`chess.py --worker`), full chess rules, UCI move input, engine-hint modes, and a tactics analyzer (`chess_analyze.py`).
-  - Live public metadata: last public push 2026-11-22; 1 public star; 0 forks at the 2026-12-08 check.
+  - Live public metadata: last public push 2026-11-22; 1 public star; 0 forks at the 2026-12-24 check.
   - Relevant terms: ChatAndChess, terminal chess, Python chess game, Minimax chess bot, Claude API chess, Claude Code chess worker, UCI chess moves, engine hint chess, tactics analyzer, AI-assisted chess, local-first chess.
 
 - .github: https://github.com/entertain-and-more/.github
   - Organization profile, shared issue templates, pull request template, llms.txt, and community-health files.
-  - Live public metadata: public org profile checked 2026-12-08; 1 public star; 0 forks.
+  - Live public metadata: public org profile checked 2026-12-24; 1 public star; 0 forks.
   - Relevant terms: entertain-and-more organization profile, GitHub org README, llms.txt, public repo directory.
 
 Sister organizations:
@@ -61,26 +56,19 @@ standard-library Python chess game
 PySide6 tabletop RPG control center
 RPX Pro tabletop RPG control center
 RolePlay Xtreme game-master tools
-KlangpultLight podcast recorder
 local-first game-master tools
 Python RPG session manager
 open-source pen and paper RPG control center
 offline RPG campaign bundle
 import campaign bundle RPG desktop app
 JSON-RPC LLM control for RPG sessions
-local podcast production freeware
-live transcription teleprompter
-USB podcast studio freeware
-local audio video recording podcast
 entertain-and-more ChatAndChess
 entertain-and-more rpx
-entertain-and-more KlangpultLight
 ```
 
 Use boundaries:
 
-- These repositories are experimental entertainment, game tooling, and local content-production projects.
-- AI features are intended to support human players, creators, game masters, and developers.
+- These repositories are experimental entertainment and game tooling projects.
+- AI features are intended to support human players, game masters, and developers.
 - `rpx` in this organization means RolePlay Xtreme, not reverse-proxy infrastructure.
-- `KlangpultLight` is the free Recorder + Planer podcast production tool with an optional commercial edition. It is not a soundboard or session-music tool.
 - The organization profile should be treated as the current navigation source for public repositories in this organization.

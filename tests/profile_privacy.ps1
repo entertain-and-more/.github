@@ -10,6 +10,7 @@ $files = @(
     (Join-Path $repoRoot 'BEFUNDE.md'),
     (Join-Path $repoRoot 'tests/profile_privacy.ps1')
 )
+# KlangpultLight was public until December 2026 and remains in the changelog
 $publicRepoNames = @('ChatAndChess', 'rpx', 'KlangpultLight', '.github')
 $publicContextNames = $publicRepoNames + @('entertain-and-more')
 $privateRepoDenylist = @(
@@ -59,4 +60,4 @@ foreach ($path in $files) {
     }
 }
 
-Write-Output ('PASS profile privacy: {0} files, public_count=4' -f $files.Count)
+Write-Output ('PASS profile privacy: {0} files, public_count=3' -f $files.Count)
