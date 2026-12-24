@@ -10,9 +10,7 @@ $files = @(
     (Join-Path $repoRoot 'BEFUNDE.md'),
     (Join-Path $repoRoot 'tests/profile_privacy.ps1')
 )
-# KlangpultLight was public until December 2026 and remains in the changelog
-$publicRepoNames = @('ChatAndChess', 'rpx', 'KlangpultLight', '.github')
-$publicContextNames = $publicRepoNames + @('entertain-and-more')
+$currentRepoNames = @('ChatAndChess', 'rpx', '.github')
 $privateRepoDenylist = @(
     $env:PROFILE_PRIVATE_REPO_DENYLIST -split ';' |
         ForEach-Object { $_.Trim() } |
@@ -21,6 +19,10 @@ $privateRepoDenylist = @(
 $utf8Strict = [System.Text.UTF8Encoding]::new($false, $true)
 
 foreach ($path in $files) {
+    $publicRepoNames = $currentRepoNames
+    # KlangpultLight was public until December 2026 and remains in the history files
+    if ((Split-Path $path -Leaf) -in 'CHANGELOG.md', 'BEFUNDE.md', 'profile_privacy.ps1') { $publicRepoNames += 'KlangpultLight' }
+    $publicContextNames = $publicRepoNames + @('entertain-and-more')
     if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {
         throw "Missing profile file: $path"
     }

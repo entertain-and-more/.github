@@ -111,9 +111,9 @@ def test_activity_snapshot_integrity():
         assert repo in en_content
         assert repo in de_content
 
-    for date in ["2026-12-07", "2026-11-22"]:
-        assert date in en_content
-        assert date in de_content
+    for content in (en_content, de_content):
+        for repo in ["ChatAndChess", "rpx"]:
+            assert re.search(rf"^\| \[{repo}\].*\*\*2026-12-24\*\* \|$", content, re.MULTILINE), repo
 
 
 def test_ecosystem_cross_linking():
@@ -134,6 +134,9 @@ def test_mermaid_diagram_syntax():
         subgraph_opens = len(re.findall(r"\bsubgraph\b", content))
         subgraph_ends = len(re.findall(r"\bend\b", content))
         assert subgraph_opens > 0
+        diagram = content.split("```mermaid", 1)[1].split("```", 1)[0]
+        for node in re.findall(r"^\s*(\w+) -", diagram, re.MULTILINE):
+            assert re.search(rf"\b{node}\s*[\[(\{{]", diagram), f"Undefined node {node} in {rel_path}"
         assert subgraph_opens == subgraph_ends, f"Mismatched subgraph blocks in {rel_path}"
 
 
