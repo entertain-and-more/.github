@@ -27,12 +27,12 @@ If you discover a security vulnerability or security concern within any reposito
 | Repository / Tool | Supported Release | Security Updates |
 |---|---|---|
 | Organization profile (`entertain-and-more/.github`) | Latest commit on `main` | :white_check_mark: Supported |
-| Active applications (`rpx`, `KlangpultLight`, `ChatAndChess`) | Latest release or commit on `main`/`master` | :white_check_mark: Supported |
+| Active applications (`rpx`, `ChatAndChess`) | Latest release or commit on `main`/`master` | :white_check_mark: Supported |
 
 ---
 
 ## Security Invariants / Sicherheitsinvarianten
 
-- **Zero-Egress & Local-First:** All desktop tools, session managers, audio recording suites, and games operate 100% locally with zero unconsented telemetry, analytics, or cloud data egress.
+- **Zero-Egress & Local-First:** All desktop tools, session managers, and games operate 100% locally with zero unconsented telemetry, analytics, or cloud data egress.
 - **Unprivileged User Mode (Non-Elevation):** Applications run strictly in standard user mode without requiring elevated administrator or root privileges.
 - **Data Integrity & Local Asset Preservation:** Save games, audio recordings, campaign bundles, and configuration files remain under complete user ownership on the local filesystem.

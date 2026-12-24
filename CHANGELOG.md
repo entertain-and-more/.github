@@ -2,6 +2,11 @@
 
 All notable changes to the `entertain-and-more/.github` organization profile repository will be documented in this file.
 
+## [2026-12-24]
+
+### Changed
+- Removed `KlangpultLight` from the public index; the repository is no longer public. The index now lists 3 public repositories.
+
 ## [2026-10-03]
 
 ### Added & Updated
