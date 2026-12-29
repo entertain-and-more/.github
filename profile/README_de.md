@@ -8,10 +8,8 @@
   <a href="https://github.com/13upto200"><img src="https://img.shields.io/badge/Schwester--Org-13upto200-1D4ED8?style=flat-square&logo=github" alt="Schwester-Org: 13upto200" /></a>
   <a href="https://github.com/entertain-and-more"><img src="https://img.shields.io/badge/Fokus-Spiele_%26_Unterhaltung-emerald?style=flat-square" alt="Fokus: Spiele & Unterhaltung" /></a>
   <a href="https://github.com/entertain-and-more"><img src="https://img.shields.io/badge/Architektur-Lokal--Zuerst-informational?style=flat-square" alt="Architektur: Lokal-Zuerst" /></a>
-  <a href="https://github.com/entertain-and-more/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Sicherheits--SLA-48h_Reaktionszeit-brightgreen?style=flat-square&logo=security" alt="Sicherheits-SLA: 48h Reaktionszeit" /></a>
   <a href="https://github.com/entertain-and-more/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-brightgreen?style=flat-square" alt="Lizenz: MIT" /></a>
   <a href="https://github.com/entertain-and-more/.github/blob/main/llms.txt"><img src="https://img.shields.io/badge/LLM--Kontext-llms.txt-orange?style=flat-square" alt="LLM-Kontext: llms.txt" /></a>
-  <a href="https://github.com/entertain-and-more"><img src="https://img.shields.io/badge/Geprüft-2026--12--24-blue?style=flat-square" alt="Geprüft 2026-12-24" /></a>
   <a href="https://github.com/entertain-and-more/.github/blob/main/profile/README.md"><img src="https://img.shields.io/badge/Sprache-English-blue?style=flat-square" alt="Englische Version" /></a>
 </p>
 
