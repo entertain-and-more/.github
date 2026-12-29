@@ -6,11 +6,11 @@ Checked **2026-12-24**: the root README, profile READMEs (English and German), a
 
 ## Current Public Index (Verified 2026-12-24)
 
-| Repository | Role | Last public push | Discovery handle |
-|---|---|---|---|
-| [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro / RolePlay Xtreme tabletop RPG control center for game masters, maps, sound, player screens, and LLM control | 2026-12-24 | `RPX Pro`, `RolePlay Xtreme`, `tabletop RPG control center`, `JSON-RPC LLM control` |
-| [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Terminal chess, Minimax bot, optional API mode, and file-worker integration | 2026-12-24 | `ChatAndChess terminal chess`, `Python Minimax chess`, `Claude Code chess worker` |
-| [.github](https://github.com/entertain-and-more/.github) | Public organization profile, shared issue templates, PR template, `llms.txt`, and community health files | 2026-12-24 | `entertain-and-more`, `GitHub org README`, `llms.txt public repo directory` |
+| Repository | Role | Last public push |
+|---|---|---|
+| [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro / RolePlay Xtreme tabletop RPG control center for game masters, maps, sound, player screens, and LLM control | 2026-12-24 |
+| [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Terminal chess, Minimax bot, optional API mode, and file-worker integration | 2026-12-24 |
+| [.github](https://github.com/entertain-and-more/.github) | Public organization profile, shared issue templates, PR template, `llms.txt`, and community health files | 2026-12-24 |
 
 ## Files & Structure
 
