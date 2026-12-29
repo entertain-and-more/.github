@@ -68,11 +68,11 @@ graph TD
 
 Geprüft am **2026-12-24**: Die Organisation umfasst derzeit **3** öffentliche Repositories (**2** aktive Softwareanwendungen und **1** Profil-Repository).
 
-| Projekt | Schwerpunkt | Technologie-Stack | Suchbegriffe | Öffentliche Aktivität |
-|---|---|---|---|---|
-| [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro / RolePlay Xtreme: Offline-Kontrollzentrum für Pen-and-Paper-Spielleitung, Welten, Karten, Charaktere, Sound, Spielerschirm, KI-Prompts, JSON-RPC-Steuerung und importierbare Kampagnenbündel (`rpx-campaign-bundle-v1`) mit PWA-Begleiter | Python, PySide6, JSON-RPC, statische PWA | `RPX Pro`, `RolePlay Xtreme`, `tabletop RPG control center`, `game-master tools`, `rpx-campaign-bundle-v1`, `offline RPG PWA`, `JSON-RPC LLM control`, `soundboard` | Öffentliches Repo; letzter Push **2026-12-24** |
-| [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Terminal-Schach mit lokalem 2-Spieler-Modus, Minimax-Tiefe (1–5), optionalem Claude-API-Modus, Dateiarbeiter (`chess.py --worker`), vollständigen Schachregeln, UCI-Eingabe, Engine-Hinweisen und Taktikanalyse (`chess_analyze.py`) | Python Standardbibliothek, optionale Anthropic-API | `terminal chess`, `Python Minimax chess`, `Claude Code chess worker`, `UCI chess moves`, `engine hint chess`, `chess tactics analyzer`, `AI chess bot` | Öffentliches Repo; letzter Push **2026-12-24** |
-| [.github](https://github.com/entertain-and-more/.github) | Organisationsprofil, Standard-Issue- und PR-Templates, `llms.txt` und Community-Standards | GitHub Profil-Repository | `entertain-and-more`, `organization profile`, `llms.txt`, `public repo directory`, `community templates` | Öffentliches Profil-Repo; geprüft **2026-12-24** |
+| Projekt | Schwerpunkt | Technologie-Stack | Öffentliche Aktivität |
+|---|---|---|---|
+| [rpx](https://github.com/entertain-and-more/rpx) | RPX Pro / RolePlay Xtreme: Offline-Kontrollzentrum für Pen-and-Paper-Spielleitung, Welten, Karten, Charaktere, Sound, Spielerschirm, KI-Prompts, JSON-RPC-Steuerung und importierbare Kampagnenbündel (`rpx-campaign-bundle-v1`) mit PWA-Begleiter | Python, PySide6, JSON-RPC, statische PWA | Öffentliches Repo; letzter Push **2026-12-24** |
+| [ChatAndChess](https://github.com/entertain-and-more/ChatAndChess) | Terminal-Schach mit lokalem 2-Spieler-Modus, Minimax-Tiefe (1–5), optionalem Claude-API-Modus, Dateiarbeiter (`chess.py --worker`), vollständigen Schachregeln, UCI-Eingabe, Engine-Hinweisen und Taktikanalyse (`chess_analyze.py`) | Python Standardbibliothek, optionale Anthropic-API | Öffentliches Repo; letzter Push **2026-12-24** |
+| [.github](https://github.com/entertain-and-more/.github) | Organisationsprofil, Standard-Issue- und PR-Templates, `llms.txt` und Community-Standards | GitHub Profil-Repository | Öffentliches Profil-Repo; geprüft **2026-12-24** |
 
 ## Schwesterorganisationen
 
