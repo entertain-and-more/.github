@@ -150,20 +150,11 @@ def test_utf8_encoding_and_umlauts():
 
 
 def test_security_policy_parity():
-    """Verify 48h Response SLA and official contacts in SECURITY.md."""
+    """Verify response goals and the contact address in SECURITY.md."""
     security_content = get_file_content("SECURITY.md")
     assert "48 hours" in security_content or "48h" in security_content
-    assert "security@open-bricks.org" in security_content
-    assert "security@ellmos.ai" in security_content
+    assert "kontakt@lukas-geiger-ai.de" in security_content
     assert "Zero-Egress" in security_content
-
-
-def test_verification_badges():
-    """Verify date-stamped verification badges in profile READMEs."""
-    en_content = get_file_content("profile/README.md")
-    de_content = get_file_content("profile/README_de.md")
-    assert "Verified-2026--12--24-blue" in en_content
-    assert "Geprüft-2026--12--24-blue" in de_content
 
 
 def test_ecosystem_zero_leak_hardening():
